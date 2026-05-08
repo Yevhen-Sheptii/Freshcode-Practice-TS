@@ -4,9 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Робота з TypeScipt</title>
-    <script src="./src/index.js"></script>
+    <script src="./src/index.js" defer></script>
+    <link rel="stylesheet" href="./src/style.css">
 </head>
 <body>
-    
+    <main>
+        <form id="survey">
+        <label for="choose">Обери колір сторінки:</label>
+        <select class="choose">
+            <option value="red">Червоний</option>
+            <option value="green">Зелений</option>
+            <option value="blue">Блакитний</option>
+        </select>
+        <label for="get-name">Ваше ім'я:</label>
+        <input id="get-name" required type="text" placeholder="Ваше ім'я"/>
+        <label for="get-age">Ваш вік:</label>
+        <input id="get-age" required type="number" placeholder="Ваш вік"/> 
+        <label for="get-hobby">Ваше хобі:</label>
+        <input id="get-hobby" required type="text" placeholder="Малювання"/>
+        <label for="get-experience">Скільки років ви цим займаєтесь?</label>
+        <input id="get-experience" required type="number" placeholder="5"/>
+        <button type="submit">Надіслати</button>
+        </form>
+        <div id="answer-block">
+        </div>
+    </main>
 </body>
 </html>
