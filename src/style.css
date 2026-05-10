@@ -1,4 +1,4 @@
-/* Color palette 
+/* Color palette for Website
 https://www.realtimecolors.com/?colors=050315-fbfbfe-2f27ce-dedcff-433bff&fonts=Inter-Inter
 */
 
@@ -12,7 +12,7 @@ body {
     color:#050315;
 }
 /*Elements*/
-#survey{
+#survey, #answer-block{
     display: flex;
     flex-direction: column;
     margin: 1em;
